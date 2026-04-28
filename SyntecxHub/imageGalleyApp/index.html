@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <h1>Image Gallery</h1>
+
+  <!-- Search -->
+  <input type="text" id="search" placeholder="Search images..." />
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button data-category="all">All</button>
+    <button data-category="bags">Bags</button>
+    <button data-category="dresses">Dresses</button>
+    <button data-category="beauty">Beauty</button>
+    <button data-category="shoes">Shoes</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <img src="../images/bag1.jpg" alt="Bag1" data-category="bags">
+    <img src="../images/dress1.jpg" alt="Dress1" data-category="dresses">
+    <img src="../images/beauty1.jpg" alt="Beauty1" data-category="beauty">
+    <img src="../images/shoe1.jpg" alt="shoe1" data-category="shoes">
+    <img src="../images/bag2.jpg" alt="Bag2" data-category="bags">
+    <img src="../images/dress2.jpg" alt="Dress2" data-category="dresses">
+    <img src="../images/beauty2.jpg" alt="Beauty2" data-category="beauty">
+    <img src="../images/shoe2.jpg" alt="shoe2" data-category="shoes">
+    <img src="../images/bag3.jpg" alt="Bag3" data-category="bags">
+    <img src="../images/dress3.jpg" alt="Dress3" data-category="dresses">
+    <img src="../images/beauty3.jpg" alt="Beauty3" data-category="beauty">
+    <img src="../images/shoe3.jpg" alt="shoe3" data-category="shoes">
+    <img src="../images/bag4.jpg" alt="Bag4" data-category="bags">
+    <img src="../images/dress4.jpg" alt="Dress4" data-category="dresses">
+    <img src="../images/beauty4.jpg" alt="Beauty4" data-category="beauty">
+    <img src="../images/shoe4.jpg" alt="shoe4" data-category="shoes">
+    
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img class="modal-content" id="modal-img">
+    <span class="next">&#10095;</span>
+    <p id="caption"></p>
+  </div>
+
+
+    <script src="../app.js" defer></script>
+</body>
+</html>
